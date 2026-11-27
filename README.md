@@ -12,8 +12,7 @@ with `python verify.py` (standard library only).
 
 > **AI disclosure.** The search was carried out by AI agents: a multi-agent "swarm" of Google Gemini 4 models running in
 > Google Antigravity on the author's PC, coordinated with Anthropic's Claude (literature search, strategy, independent
-> verification, extra GPU/CP-SAT experiments on Google Colab). The human author (Doğukan Agar, 2nd-year EE student,
-> İstanbul Medeniyet University) directed the project but is not a specialist in algebraic graph theory.
+> verification, extra GPU/CP-SAT experiments on Google Colab). The human author directed the project but is not a specialist in algebraic graph theory.
 > Please treat this as an AI-assisted computational result and verify it yourself.
 
 ## The score
